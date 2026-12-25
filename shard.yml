@@ -1,0 +1,10 @@
+name: ara4152
+version: 0.1.0
+authors:
+  - allyxzs
+description: "Vaccination & Deworming Caregiver — Daily-care assistant for vaccination & deworming with a checklist, notes and warning signs (ARA 4152, Crystal, local-first, EN/PT/ES)"
+license: MIT
+crystal: ">= 1.10.0"
+targets:
+  ara4152:
+    main: src/main.cr
